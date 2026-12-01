@@ -38,7 +38,7 @@ def neuron(x, w, b, activation):
     elif activation == "relu":
         yp = relu([tmp[i] + b for i in range(len(tmp))])
     elif activation == "leaky_relu":
-        yp = relu([tmp[i] + b for i in range(len(tmp))])
+        yp = leaky_relu([tmp[i] + b for i in range(len(tmp))])
     elif activation == "tanh":
         yp = tanh([tmp[i] + b for i in range(len(tmp))])
     else:
