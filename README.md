@@ -43,7 +43,7 @@ Obwohl KI-ENNA vornehmlich ein didaktisches Tool ist, kann es bspw. für die Ech
 Mit der [KI-ENNA-APP](https://statistical-thinking.de/ai-anne-app.html) können neuronale Netze **direkt im Browser trainiert** und auf einen Microcontroller exportiert werden.
 Dabei stehen 'ReLU', 'Leaky ReLU', 'Sigmoid' und 'Tanh' als Aktivierungsfunktionen zur Verfügung.
 Bei Bedarf können auch andere Klassifikationsdaten für das Training verwendet werden.
-Im Ordner "micropython" befindet sich der **Code zur Initialisierung des Microcontrollers** (*main.py*) und wo die Parameter eingefügt werden können.
+Im Ordner "microcontroller" befindet sich der **Code zur Initialisierung des Microcontrollers** (*main.py*) und wo die Parameter eingefügt werden können.
 Dieser wird via [THONNY](https://thonny.org/) **auf den Microcontroller kopiert** und dieser anschließend neu gestartet - das ist es auch schon!
 KI-ENNA (*micropython_code.py*) funktioniert natürlich auch direkt in Thonny und jeder Python Umgebung, ganz ohne Display, RGB-Matrix oder Abhängigkeiten und demonstriert sowohl vortrainierte Neuronale Netze als auch Forward und Backward Propagation direkt auf dem Microcontroller. Eine **Rust-Version** (*rust_code.rs*) gibt es selbstverständlich auch.
 
@@ -113,7 +113,7 @@ Although AI-ANNE is primarily a teaching tool, it can also be used for real-time
 With the [AI-ENNA-APP](https://statistical-thinking.de/ai-anne-app.html), neural networks can be **trained directly in the browser** and exported to a microcontroller.
 'ReLU', 'Leaky ReLU', 'Sigmoid' and 'Tanh' are available as activation functions.
 If necessary, other classification data can also be used for training.
-The “micropython” folder contains the **code for initializing the microcontroller** (*main.py*) and indicates where to copy & paste the parameters.
+The “microcontroller” folder contains the **code for initializing the microcontroller** (*main.py*) and indicates where to copy & paste the parameters.
 The code is **copied to the microcontroller** via [Thonny](https://thonny.org/) and the microcontroller is then restarted - that's it!
 AI-ANNE (*micropython_code.py*) works directly in Thonny and any Python environment, even without display, RGB matrix or dependencies and demonstrates pretrained neural networks as well as forward and backward propagation on a microcontroller. Of course, there is also a **Rust version** (*rust_code.rs*).
 
