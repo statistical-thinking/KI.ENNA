@@ -1,3 +1,7 @@
+[![DOI](https://joss.theoj.org/papers/10.21105/joss.08039/status.svg)](https://doi.org/10.21105/joss.08039)
+
+------------------------------------------------------------------------------------------
+
 <p align="center">
     <img width="40%" src="images/KI-ENNA-LOGO.png" alt="KI-ENNA LOGO">
 </p>
@@ -58,10 +62,6 @@ Dies ist ein Beispiel, wie KI-ENNA als interaktives Lerntool im Klassenraum verw
 In der aktuellen Version 2.0.1 steht KI-ENNA unter der **MIT Lizens** zur Verfügung.
 Version 1.0 von 2021 war noch unter der German Free Software License verfgügbar.
 Besonderer Dank gilt **@tonygod2** von instructables.com für seine hilfreichen Display-Tutorials.
-
-------------------------------------------------------------------------------------------
-
-[![DOI](https://joss.theoj.org/papers/10.21105/joss.08039/status.svg)](https://doi.org/10.21105/joss.08039)
 
 ------------------------------------------------------------------------------------------
 
